@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gmac Utilities Ltd | Vacuum Excavation Armagh</title>
+    <link rel="icon" type="image/x-icon" href="https://gmacutilities.com/wp-content/uploads/2019/12/gmac-logo-300.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0d4d8c;
+            --secondary: #e6a23c;
+            --dark: #333333;
+            --light: #f8f9fa;
+            --gray: #6c757d;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 4px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #d68910;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            background-color: #0a3d6d;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            font-weight: 600;
+            color: var(--dark);
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 180px 0 120px;
+            margin-top: 80px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 25px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            font-size: 1.2rem;
+        }
+
+        .hero-content a {
+            color: var(--secondary);
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .hero-content a:hover {
+            text-decoration: underline;
+        }
+
+        /* Video Section */
+        .video-section {
+            background-color: var(--light);
+        }
+
+        .video-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .video-content h2 {
+            color: var(--primary);
+            font-size: 2rem;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Content Sections */
+        .content-section {
+            padding: 60px 0;
+        }
+
+        .content-section:nth-child(even) {
+            background-color: var(--light);
+        }
+
+        .content-section h2 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .content-section p {
+            margin-bottom: 20px;
+            color: var(--gray);
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            padding: 30px;
+            text-align: center;
+            border-top: 4px solid var(--primary);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            color: var(--dark);
+        }
+
+        /* CTA Sections */
+        .cta-section {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            font-size: 1.2rem;
+        }
+
+        /* Why Choose Us */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .feature-icon {
+            font-size: 1.8rem;
+            color: var(--secondary);
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+
+        /* Testimonials */
+        .testimonials-slider {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            color: var(--gray);
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 15px;
+            background-color: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+
+        /* Service Areas */
+        .areas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .area-item {
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            border-left: 4px solid var(--primary);
+        }
+
+        .area-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        .faq-question {
+            padding: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--light);
+            color: var(--primary);
+        }
+
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 20px;
+            max-height: 500px;
+        }
+
+        /* Contact & Map */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .contact-details {
+            margin-bottom: 30px;
+        }
+
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .contact-detail i {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            margin-right: 15px;
+            width: 25px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        .map-container {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: #ddd;
+            padding: 70px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo img {
+            height: 60px;
+            margin-bottom: 20px;
+        }
+
+        .footer-about p {
+            margin-bottom: 20px;
+        }
+
+        .footer-links h3, .footer-services h3 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-links ul, .footer-services ul {
+            list-style: none;
+        }
+
+        .footer-links li, .footer-services li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a, .footer-services a {
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover, .footer-services a:hover {
+            color: var(--secondary);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .video-container, .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                background-color: white;
+                transition: left 0.3s ease;
+                box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            }
+            
+            nav.active {
+                left: 0;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                padding: 20px;
+            }
+            
+            nav ul li {
+                margin: 0 0 20px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero {
+                padding: 150px 0 80px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            section {
+                padding: 60px 0;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .features-grid, .testimonials-slider {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container container">
+            <div class="logo">
+                <a href="#home"><img src="https://gmacutilities.com/wp-content/uploads/2019/12/gmac-logo-300.png" alt="Gmac Utilities Ltd Logo"></a>
+            </div>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#areas">Service Areas</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Professional Vacuum Excavation Services in Armagh</h1>
+            <div class="hero-content">
+                <p>Gmac Utilities Ltd provides precision <a href="https://gmacutilities.com/" target="_blank">vacuum excavation Armagh</a> services for safe and efficient underground utility exposure. Our expert team uses the latest technology to deliver reliable results with minimal disruption to your site. Contact us today for a free consultation.</p>
+            </div>
+            <a href="tel:+442837511911" class="btn">Call Now: +44 28 3751 1911</a>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section" id="about">
+        <div class="container">
+            <div class="video-container">
+                <div class="video-content">
+                    <h2>Precision Vacuum Excavation for Safe Utility Exposure</h2>
+                    <p>At Gmac Utilities Ltd, we specialize in non-destructive digging techniques that protect underground infrastructure while providing precise access for maintenance and installation work. Our vacuum excavation services in Armagh are the safest method for exposing utilities without causing damage to existing pipelines or cables.</p>
+                    <p>Using state-of-the-art equipment, our trained technicians can quickly and accurately excavate around sensitive utilities, significantly reducing the risk of costly repairs and project delays. This method is particularly valuable in urban areas where traditional excavation methods pose significant risks to infrastructure and public safety.</p>
+                </div>
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/KEjGUoi_6bk" title="Vacuum Excavation Demonstration" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section 1 -->
+    <section class="content-section">
+        <div class="container">
+            <h2>Horizontal Directional Drilling for Minimal Surface Disruption</h2>
+            <p>Our Horizontal Directional Drilling (HDD) services provide a trenchless solution for installing utilities beneath obstacles such as roads, rivers, and existing structures. This method minimizes surface disruption, reduces environmental impact, and lowers restoration costs compared to traditional open-cut excavation methods.</p>
+            <p>With advanced guidance systems and experienced operators, we can accurately install pipes, conduits, and cables over long distances with precise depth and alignment control. This makes HDD ideal for fiber optic installations, gas and water pipelines, and electrical conduits where maintaining surface integrity is crucial.</p>
+        </div>
+    </section>
+
+    <!-- Content Section 2 -->
+    <section class="content-section">
+        <div class="container">
+            <h2>Advanced Electro-Fusion for Durable Pipeline Connections</h2>
+            <p>Gmac Utilities Ltd offers professional electro-fusion services for creating strong, leak-proof joints in polyethylene pipeline systems. Our certified technicians use state-of-the-art equipment and follow strict quality control procedures to ensure every joint meets industry standards and regulatory requirements.</p>
+            <p>This joining method is particularly valuable for gas and water distribution networks where joint integrity is critical for system safety and longevity. Our electro-fusion services include pre-joining inspections, surface preparation, precise fusion cycles, and post-fusion testing to guarantee optimal performance.</p>
+        </div>
+    </section>
+
+    <!-- Content Section 3 -->
+    <section class="content-section">
+        <div class="container">
+            <h2>Comprehensive Auger Boring for Efficient Crossings</h2>
+            <p>Our auger boring services provide an efficient solution for installing casing pipes beneath obstacles with minimal surface disruption. This trenchless method is ideal for road and railway crossings, where maintaining traffic flow and reducing community impact are important considerations.</p>
+            <p>Using specialized equipment, we can install steel casing pipes of various diameters with precise alignment and grade control. Our experienced team carefully monitors the boring process to ensure accurate installation while protecting existing underground utilities from damage.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>OUR SERVICES</h2>
+                <p>Gmac Utilities Ltd offers a comprehensive range of underground utility installation and maintenance services across Armagh and surrounding areas.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Horizontal Directional Drilling (HDD)</h3>
+                    <p>Trenchless installation of utilities beneath obstacles with minimal surface disruption.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Electro/Butt Fusion</h3>
+                    <p>Precision joining of polyethylene pipes for gas and water distribution networks.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-screwdriver"></i>
+                    <h3>Auger Boring</h3>
+                    <p>Efficient installation of casing pipes for road and railway crossings.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-vacuum"></i>
+                    <h3>Vacuum Excavation</h3>
+                    <p>Non-destructive digging for safe exposure of underground utilities.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-hammer"></i>
+                    <h3>Percussion Moling</h3>
+                    <p>Impact moling for installing small diameter services in compact soils.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-digging"></i>
+                    <h3>Shaft Sinking</h3>
+                    <p>Vertical excavation for access to underground utilities and installations.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-tree"></i>
+                    <h3>Timber Heading</h3>
+                    <p>Traditional timber support methods for excavation in challenging ground conditions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section 1 -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Need Professional Vacuum Excavation Services in Armagh?</h2>
+            <div class="cta-content">
+                <p>Contact Gmac Utilities Ltd today for reliable, efficient, and safe underground utility solutions. Our experienced team is ready to handle your project with precision and care.</p>
+            </div>
+            <a href="tel:+442837511911" class="btn btn-primary">Call Now: +44 28 3751 1911</a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Gmac Utilities Ltd?</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-award"></i></div>
+                    <div>
+                        <h3>Industry Experience</h3>
+                        <p>Over 15 years of specialized experience in utility installation and maintenance.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-users-cog"></i></div>
+                    <div>
+                        <h3>Certified Technicians</h3>
+                        <p>All our technicians are fully certified and receive ongoing training on the latest equipment.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div>
+                        <h3>Safety First Approach</h3>
+                        <p>Rigorous safety protocols and comprehensive risk assessments for every project.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-tools"></i></div>
+                    <div>
+                        <h3>Modern Equipment</h3>
+                        <p>State-of-the-art machinery and technology for efficient, precise operations.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                    <div>
+                        <h3>Timely Completion</h3>
+                        <p>We respect project timelines and work efficiently to minimize disruption to your operations.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+                    <div>
+                        <h3>Customer Focused</h3>
+                        <p>Personalized service with clear communication and attention to your specific requirements.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Client Says About Gmac Utilities Ltd</h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Gmac Utilities completed our fiber optic installation project ahead of schedule with minimal disruption to our operations. Their vacuum excavation work was precise and safe."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JD</div>
+                        <div>
+                            <h4>John Davies</h4>
+                            <p>Project Manager, Telecom Solutions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Excellent HDD work for our water pipeline crossing under the motorway. Professional team, accurate work, and great communication throughout the project."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div>
+                            <h4>Michael Ryan</h4>
+                            <p>Utilities Director, Water Services Co.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "The electro-fusion work on our gas distribution network was flawless. Gmac's attention to detail and quality control gave us complete confidence in their work."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SC</div>
+                        <div>
+                            <h4>Sarah Clarke</h4>
+                            <p>Operations Manager, Gas Network Ltd</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Areas -->
+    <section class="areas-section" id="areas">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Service Areas</h2>
+                <p>We provide comprehensive utility services across Armagh and the surrounding regions</p>
+            </div>
+            <div class="areas-grid">
+                <div class="area-item">
+                    <h3>Armagh</h3>
+                    <p>Primary Service Area</p>
+                </div>
+                <div class="area-item">
+                    <h3>Portadown</h3>
+                    <p>Full Service Coverage</p>
+                </div>
+                <div class="area-item">
+                    <h3>Dungannon</h3>
+                    <p>Complete Utility Solutions</p>
+                </div>
+                <div class="area-item">
+                    <h3>Newry</h3>
+                    <p>Expert Service Team</p>
+                </div>
+                <div class="area-item">
+                    <h3>Lisburn</h3>
+                    <p>Professional Installation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions (FAQs)</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">What is vacuum excavation and why is it safer than traditional digging? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>Vacuum excavation uses high-pressure air or water to break up soil, which is then immediately removed by a powerful vacuum system. This non-destructive method is significantly safer than traditional digging because it minimizes the risk of damaging underground utilities, reduces worker exposure to hazardous situations, and creates a cleaner, more precise excavation area.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How does Horizontal Directional Drilling minimize environmental impact? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>HDD is a trenchless technology that installs pipes and conduits underground without continuous open trenches. This approach minimizes surface disruption, reduces soil erosion, protects tree roots and vegetation, and avoids disturbing natural habitats. The process also generates less noise and dust pollution compared to traditional open-cut methods.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What types of projects typically require auger boring services? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>Auger boring is commonly used for installing casing pipes beneath roads, railways, airport runways, and other sensitive surface areas where maintaining traffic flow or minimizing disruption is critical. It's ideal for utility crossings, drainage installations, and conduit placements where traditional trenching would cause significant surface disruption.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What safety certifications do your technicians hold? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>All Gmac Utilities technicians hold relevant industry certifications including NRSWA (New Roads and Street Works Act) qualifications, CSCS cards, and specific equipment operation certifications. Our fusion technicians are certified to industry standards for electro-fusion and butt fusion procedures, and we conduct regular safety training to maintain the highest safety standards.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How do you locate and protect existing utilities before excavation? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>We follow a comprehensive utility detection process that includes reviewing existing utility maps, conducting cable avoidance tool (CAT) scans, and using ground penetrating radar (GPR) where necessary. For critical areas, we employ vacuum excavation for trial holes to physically confirm utility locations before proceeding with main excavation work.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What is the typical lead time for scheduling vacuum excavation services? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>Lead times vary based on project scope and current schedule, but we typically can schedule standard vacuum excavation services within 5-7 working days. For emergency situations or urgent requirements, we offer priority service with faster response times. We recommend contacting us as early as possible in your project planning to secure your preferred dates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Us</h3>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone Number</h4>
+                                <p><a href="tel:+442837511911">+44 28 3751 1911</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Address</h4>
+                                <p><a href="mailto:info@gmacutilities.com">info@gmacutilities.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Service Area</h4>
+                                <p>Armagh and surrounding regions including Portadown, Dungannon, Newry, and Lisburn</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/gmac-utilities-ltd-4477a5133/" class="social-link" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/gmac_utilities/" class="social-link" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/gmacutilities" class="social-link" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2326.6747093140116!2d-6.629985092596156!3d54.32738188646481!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x486094b0742678f7%3A0x3ebc1d1414b5675c!2sGmac%20Utilities%20Ltd!5e0!3m2!1sen!2s!4v1770734557488!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Start Your Utility Project in Armagh?</h2>
+            <div class="cta-content">
+                <p>Contact Gmac Utilities Ltd today for a free consultation and quote. Our team of experts is ready to discuss your project requirements and provide the perfect solution.</p>
+            </div>
+            <a href="tel:+442837511911" class="btn btn-primary">Call Now: +44 28 3751 1911</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <img src="https://gmacutilities.com/wp-content/uploads/2019/12/gmac-logo-300.png" alt="Gmac Utilities Ltd Logo">
+                    </div>
+                    <p>Gmac Utilities Ltd provides professional underground utility installation and maintenance services across Armagh and surrounding areas. With over 15 years of experience, we deliver safe, efficient, and reliable solutions for all your utility needs.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#areas">Service Areas</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="#services">Horizontal Directional Drilling</a></li>
+                        <li><a href="#services">Electro/Butt Fusion</a></li>
+                        <li><a href="#services">Auger Boring</a></li>
+                        <li><a href="#services">Vacuum Excavation</a></li>
+                        <li><a href="#services">Percussion Moling</a></li>
+                        <li><a href="#services">Shaft Sinking</a></li>
+                        <li><a href="#services">Timber Heading</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>COPYRIGHT 2022 Gmac Utilities Ltd | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            mainNav.classList.toggle('active');
+            mobileMenuBtn.innerHTML = mainNav.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mainNav a').forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('active');
+                
+                // Close other FAQ items
+                document.querySelectorAll('.faq-item').forEach(otherItem => {
+                    if (otherItem !== item && otherItem.classList.contains('active')) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Header background on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 5px 20px rgba(0,0,0,0.1)';
+            } else {
+                header.style.boxShadow = '0 2px 15px rgba(0,0,0,0.1)';
+            }
+        });
+    </script>
+</body>
+</html>
